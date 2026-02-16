@@ -1,0 +1,106 @@
+/* Backgrounds */
+.login-bg {
+  background: url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1500&q=80') no-repeat center/cover;
+  height: 100vh;
+}
+
+.diary-bg {
+  background: url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1500&q=80') no-repeat center/cover;
+  min-height: 100vh;
+}
+
+/* Animations */
+.fade-in {
+  animation: fade 1.2s ease;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.slide-up {
+  animation: slide 1s ease;
+}
+
+@keyframes slide {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Login Page */
+.login-container {
+  max-width: 350px;
+  padding: 30px;
+  margin: 120px auto;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  text-align: center;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+}
+
+.note { font-size: 13px; opacity: 0.8; }
+
+/* Common UI */
+body {
+  font-family: Arial;
+  color: #fff;
+}
+
+/* Diary Card */
+.container {
+  max-width: 650px;
+  margin: auto;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 25px;
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  color: #fff;
+}
+
+/* Inputs */
+textarea, input, select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.25);
+  color: #fff;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.save-btn {
+  padding: 14px;
+  background: #ffcc00;
+  color: #000;
+  width: 100%;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.logout-btn {
+  background: red;
+  padding: 8px 15px;
+  border-radius: 8px;
+  border: none;
+  color: #fff;
+}
+
+.entry {
+  background: rgba(0,0,0,0.4);
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  animation: fade 0.7s;
+}
+
+.entry-buttons button {
+  background: #00e1ff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  color: black;
+}

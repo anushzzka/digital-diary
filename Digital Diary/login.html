@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - Digital Diary</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="login-bg">
+
+<div class="login-container fade-in">
+    <h1>Welcome Back</h1>
+    <p>Login to your Digital Diary</p>
+
+    <input type="text" id="username" placeholder="Enter Username">
+    <input type="password" id="password" placeholder="Enter Password">
+
+    <button id="loginBtn" class="save-btn">Login</button>
+
+    <p class="note">Default: Username: <b>user</b> | Password: <b>1234</b></p>
+</div>
+
+<script>
+document.getElementById("loginBtn").onclick = () => {
+    let u = document.getElementById("username").value;
+    let p = document.getElementById("password").value;
+
+    if (u === "user" && p === "1234") {
+        window.location.href = "index.html";
+    } else {
+        alert("Invalid Login!");
+    }
+};
+</script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Diary</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="diary-bg">
+
+<div class="top-bar fade-in">
+  <h1>Digital Diary</h1>
+  <button id="themeToggle">🌙</button>
+  <button id="logoutBtn" class="logout-btn">Logout</button>
+</div>
+
+<div class="container slide-up">
+
+<textarea id="entryText" placeholder="Write your diary entry..."></textarea>
+<div class="small-info">
+  <span id="charCount">0</span> / 500 characters
+</div>
+
+<input type="date" id="entryDate">
+
+<button id="saveBtn" class="save-btn">Save Entry</button>
+
+<div class="options">
+  <input type="text" id="searchBox" placeholder="Search entries...">
+  <select id="sortSelect">
+    <option value="newest">Newest First</option>
+    <option value="oldest">Oldest First</option>
+  </select>
+</div>
+
+<h2>Your Entries</h2>
+<div id="entriesList"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
